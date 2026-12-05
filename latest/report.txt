@@ -1,0 +1,48 @@
+Kalshi paper report 2026-12-05_1337 (pretend money, real Kalshi prices)
+Limits: $3.0/trade, $6.0/event, $50.0 deployed max, start $100.0
+Runs in the last 24h: 202, longest gap 3.5h
+No bot buys anything priced under $0.21. Retired bots keep their record but don't trade.
+
+cash-v1        equity $ 100.00  net   +0.00  (settled +0.00, open +0.00)  fees $0.00  settled 0 (0W/0L)  open 0  worst drop $0.00  the bar to beat
+random-v1      equity $  25.06  net  -74.94  (settled -69.43, open +0.00)  fees $23.38  settled 219 (91W/128L)  open 0  worst drop $95.11  RETIRED (record kept)
+favorite-v1    equity $  54.99  net  -45.01  (settled -9.34, open -18.78)  fees $15.37  settled 731 (665W/66L)  open 19  worst drop $68.36  losing to cash
+momentum-v1    equity $  66.10  net  -33.90  (settled -33.90, open +0.00)  fees $8.26  settled 105 (53W/52L)  open 0  worst drop $42.24  RETIRED (record kept)
+reversion-v1   equity $   8.11  net  -91.89  (settled -91.89, open +0.00)  fees $11.16  settled 88 (24W/64L)  open 0  worst drop $97.23  RETIRED (record kept)
+random-v2      equity $   0.32  net  -99.68  (settled -77.58, open +0.00)  fees $122.80  settled 1755 (975W/780L)  open 0  worst drop $189.12  losing to cash
+weather-v1     equity $   0.20  net  -99.80  (settled -99.80, open +0.00)  fees $11.61  settled 119 (51W/68L)  open 0  worst drop $99.91  losing to cash
+
+Ready for more money? (100+ settled, profit after fees, t-score 3.7+ because 231 bots are being tested at once)
+  favorite-v1    731 settled, -9.34 total, -0.013/trade, t-score -0.4 -> NO, profit isn't proven
+  random-v2      1755 settled, -77.58 total, -0.044/trade, t-score -0.8 -> NO, profit isn't proven
+  weather-v1     119 settled, -99.80 total, -0.839/trade, t-score -2.6 -> NO, profit isn't proven
+
+ARMY: 224 bots, 219 have traded, 131817 settled bets, 691 open
+Luck line: the best of 30 random bots is luck-11-v1 at -73.77 settled (1205 bets). A strategy below this hasn't shown anything luck can't do.
+Top 15 by settled profit (ties: by equity):
+  wx2-b0-e08-h14-m0.5-v1   settled  +38.61  equity $ 120.69  113W/114L  open 6  t-score 0.6 -> NO, profit isn't proven
+  wx2-b0-e15-h14-m0.5-v1   settled  +33.77  equity $ 112.84  91W/103L  open 6  t-score 0.5 -> NO, profit isn't proven
+  sports-21-33-6h-v1       settled  +32.96  equity $ 121.14  7W/6L  open 0  t-score 1.7 -> not yet
+  weather-33-45-48h-v1     settled  +23.87  equity $  92.59  148W/211L  open 21  t-score 0.4 -> NO, profit isn't proven
+  yesonly-crypto-92-97-6h-v1 settled  +20.19  equity $ 119.85  2210W/112L  open 9  t-score 0.7 -> NO, profit isn't proven
+  finance-21-33-48h-v1     settled  +13.04  equity $ 113.04  4W/6L  open 0  t-score 0.8 -> not yet
+  wx2-b0-e08-h14-m1-v1     settled   +6.44  equity $  88.55  105W/124L  open 6  t-score 0.1 -> NO, profit isn't proven
+  weather-80-88-48h-v1     settled   +4.23  equity $ 104.23  30W/5L  open 0  t-score 0.8 -> not yet
+  other-80-88-48h-v1       settled   +4.18  equity $ 104.18  149W/24L  open 0  t-score 0.3 -> NO, profit isn't proven
+  finance-80-88-4h-v1      settled   +0.00  equity $ 100.00  0W/0L  open 0  
+  finance-80-88-12h-v1     settled   +0.00  equity $ 100.00  0W/0L  open 0  
+  finance-70-78-4h-v1      settled   +0.00  equity $ 100.00  0W/0L  open 0  
+  finance-70-78-12h-v1     settled   +0.00  equity $ 100.00  0W/0L  open 0  
+  finance-21-33-6h-v1      settled   +0.00  equity $ 100.00  0W/0L  open 0  
+  sports-88-96-12h-v1      settled   +0.00  equity $  94.25  0W/0L  open 0  
+Bottom 5:
+  wx-s15-e05-sd10-v1       settled  -99.97  equity $   0.03  65W/66L
+  weather-21-33-6h-v1      settled  -99.99  equity $   0.01  61W/195L
+  finance-88-96-12h-v1     settled -100.00  equity $   0.00  275W/58L
+  finance-33-45-6h-v1      settled -100.00  equity $   0.00  27W/78L
+  crypto-80-88-4h-v1       settled -100.00  equity $   0.00  1833W/370L
+Army bots READY for more money: none yet
+
+Open marks: 0 position(s) had NO quote and 285 had no bid; both are valued at $0 above. Settled P&L is the real number.
+
+Biggest open exposure by underlying (same coin / commodity / game across markets):
+  favorite-v1    ETH $9.19, BTC $5.65, KXSOLD $5.42
